@@ -1,20 +1,20 @@
 {
-  "name": "django_render_block",
-  "package": "django-render-block",
-  "version": "1.0.0",
-  "title": "مكتبة django_render_block — مكتبة render_block للغة APL للغة APL",
-  "description": "مكتبة render_block للغة APL. كلمات عربية للغة APL تلف حزمة render_block.",
-  "entry": "django_render_block_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-render-block"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_render_block"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_render_block"
+ "name": "django_render_block",
+ "package": "django-render-block",
+ "version": "1.0.0",
+ "title": "مكتبة django_render_block للغة APL",
+ "description": "مكتبة render_block للغة APL. كلمات عربية للغة APL تلف حزمة render_block.",
+ "entry": "django_render_block_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-render-block"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_render_block"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_render_block"
 }
